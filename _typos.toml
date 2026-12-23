@@ -1,0 +1,43 @@
+[files]
+extend-exclude = [
+  ".git/",
+  "*.lock",
+  "pnpm-lock.yaml",
+  "package-lock.json",
+  "yarn.lock",
+  "composer.lock",
+  "go.sum",
+]
+
+[default.extend-words]
+# Project tools and standards
+actionlint = "actionlint"
+bats = "bats"
+cocogitto = "cocogitto"
+corepack = "corepack"
+cosign = "cosign"
+cyclonedx = "cyclonedx"
+gitleaks = "gitleaks"
+jsdom = "jsdom"
+kebab = "kebab"
+lefthook = "lefthook"
+mise = "mise"
+moscow = "moscow"
+openvex = "openvex"
+phpstan = "phpstan"
+playwright = "playwright"
+renovate = "renovate"
+sarif = "sarif"
+sbom = "sbom"
+shellcheck = "shellcheck"
+slsa = "slsa"
+spdx = "spdx"
+stryker = "stryker"
+syft = "syft"
+symlink = "symlink"
+symlinks = "symlinks"
+symfony = "symfony"
+tanstack = "tanstack"
+taskfile = "taskfile"
+trivy = "trivy"
+vitest = "vitest"

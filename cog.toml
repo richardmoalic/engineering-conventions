@@ -1,0 +1,19 @@
+# Conventional Commits policy (11 allowed types)
+# See .agent/decisions/0007-self-validation-and-repository-governance.md
+
+tag_prefix = "v"
+ignore_merge_commits = false
+ignore_fixup_commits = false
+
+[commit_types]
+build = { changelog_title = "Build System", omit_from_changelog = true }
+chore = { changelog_title = "Miscellaneous Chores", omit_from_changelog = true }
+ci = { changelog_title = "Continuous Integration", omit_from_changelog = true }
+docs = { changelog_title = "Documentation", omit_from_changelog = true }
+feat = { changelog_title = "Features", bump_minor = true }
+fix = { changelog_title = "Bug Fixes", bump_patch = true }
+perf = { changelog_title = "Performance Improvements", bump_patch = true }
+refactor = { changelog_title = "Refactoring", omit_from_changelog = true }
+style = { changelog_title = "Style", omit_from_changelog = true }
+test = { changelog_title = "Tests", omit_from_changelog = true }
+security = { changelog_title = "Security", bump_patch = true }

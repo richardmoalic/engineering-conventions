@@ -1,0 +1,37 @@
+# Tool-runner local state and caches
+.mise/
+.cache/
+
+# Build, artifact, and generated outputs
+dist/
+build/
+artifacts/
+ci-tools.json
+
+# Test, coverage, and mutation reports
+coverage/
+test-results/
+reports/
+*.tmp
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Regenerated agent skill symlink bridge (keep .agents/skills/ committed)
+.claude/skills/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+*~

@@ -1,0 +1,13 @@
+# Normalize text line endings across platforms
+* text=auto eol=lf
+
+# Mark committed lockfiles as generated so language stats stay accurate
+mise.lock linguist-generated=true
+pnpm-lock.yaml linguist-generated=true
+package-lock.json linguist-generated=true
+yarn.lock linguist-generated=true
+composer.lock linguist-generated=true
+Cargo.lock linguist-generated=true
+go.sum linguist-generated=true
+poetry.lock linguist-generated=true
+uv.lock linguist-generated=true
